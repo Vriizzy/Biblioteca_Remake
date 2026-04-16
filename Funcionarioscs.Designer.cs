@@ -56,7 +56,7 @@
             this.btnCadastrar.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnCadastrar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnCadastrar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnCadastrar.FillColor = System.Drawing.Color.MidnightBlue;
+            this.btnCadastrar.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
             this.btnCadastrar.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.btnCadastrar.ForeColor = System.Drawing.Color.White;
             this.btnCadastrar.Location = new System.Drawing.Point(394, 427);
@@ -71,7 +71,7 @@
             this.btnAtualizar.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnAtualizar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnAtualizar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnAtualizar.FillColor = System.Drawing.Color.MidnightBlue;
+            this.btnAtualizar.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
             this.btnAtualizar.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.btnAtualizar.ForeColor = System.Drawing.Color.White;
             this.btnAtualizar.Location = new System.Drawing.Point(394, 481);
@@ -86,7 +86,7 @@
             this.btnLimparSelecao.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnLimparSelecao.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnLimparSelecao.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnLimparSelecao.FillColor = System.Drawing.Color.MidnightBlue;
+            this.btnLimparSelecao.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
             this.btnLimparSelecao.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.btnLimparSelecao.ForeColor = System.Drawing.Color.White;
             this.btnLimparSelecao.Location = new System.Drawing.Point(394, 367);
@@ -228,7 +228,7 @@
             this.btnTelaPrincipal.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnTelaPrincipal.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnTelaPrincipal.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnTelaPrincipal.FillColor = System.Drawing.Color.MidnightBlue;
+            this.btnTelaPrincipal.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
             this.btnTelaPrincipal.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.btnTelaPrincipal.ForeColor = System.Drawing.Color.White;
             this.btnTelaPrincipal.Location = new System.Drawing.Point(17, 7);

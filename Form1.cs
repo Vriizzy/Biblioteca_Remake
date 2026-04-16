@@ -32,7 +32,7 @@ namespace BibliotecaRemake
             livros = new Livros();
             livros.Dock = DockStyle.Fill;
             tpLivros.Controls.Add(livros);
-            livros.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
+           
 
             usuario = new Usuario();
             usuario.Dock = DockStyle.Fill;
@@ -63,21 +63,54 @@ namespace BibliotecaRemake
 
         private void btnLivros_Click(object sender, EventArgs e)
         {
+            if (livros != null)//Vou limpar todos os elementos
+            livros.Dispose();//
+            livros = null;
+            tpLivros.Controls.Clear();
+            livros = new Livros();
+            livros.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
+            tpLivros.Controls.Add(livros);
             tcControle.SelectTab(tpLivros);
+
+
         }
 
         private void btnUsuario_Click(object sender, EventArgs e)
         {
+        
+            if (usuario != null)
+                usuario.Dispose();
+            usuario = null;
+            tpUsuario.Controls.Clear();
+            usuario = new Usuario();
+            usuario.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
+            tpUsuario.Controls.Add(usuario);
             tcControle.SelectTab(tpUsuario);
         }
 
         private void btnFuncionarios_Click(object sender, EventArgs e)
         {
+
+            if (funcionarios != null)
+                funcionarios. Dispose();
+            funcionarios = null;
+            tpFuncionarios.Controls.Clear();
+            funcionarios = new Funcionarioscs();
+            funcionarios.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
+            tpFuncionarios.Controls.Add(funcionarios);
             tcControle.SelectTab(tpFuncionarios);
         }
 
         private void btnEmprestimos_Click(object sender, EventArgs e)
         {
+          
+            if (emprestimos != null)
+                emprestimos.Dispose();
+            emprestimos = null;
+            tpEmprestimos.Controls.Clear();
+            emprestimos = new Emprestimos();
+            emprestimos.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
+            tpEmprestimos.Controls.Add(emprestimos);
             tcControle.SelectTab(tpEmprestimos);
         }
     }

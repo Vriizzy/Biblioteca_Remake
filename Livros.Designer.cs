@@ -30,18 +30,19 @@
         {
             this.components = new System.ComponentModel.Container();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.btnCadastrar = new Siticone.Desktop.UI.WinForms.SiticoneButton();
-            this.btnAtualizar = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.btnTelaPrincipal = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.btnAjustes = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.btnAcoes = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.btnLimparSelecao = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.label7 = new System.Windows.Forms.Label();
-            this.textBox7 = new System.Windows.Forms.TextBox();
-            this.listBox1 = new System.Windows.Forms.ListBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.txtPesquisa = new System.Windows.Forms.TextBox();
+            this.lboLivros = new System.Windows.Forms.ListBox();
+            this.txtAutor = new System.Windows.Forms.TextBox();
+            this.txtEditor = new System.Windows.Forms.TextBox();
+            this.txtQuantidade = new System.Windows.Forms.TextBox();
+            this.txtGenero = new System.Windows.Forms.TextBox();
+            this.txtISBN = new System.Windows.Forms.TextBox();
+            this.txtTitulo = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
@@ -50,26 +51,25 @@
             this.label1 = new System.Windows.Forms.Label();
             this.siticoneAnimateWindow1 = new Siticone.Desktop.UI.WinForms.SiticoneAnimateWindow(this.components);
             this.siticoneAnimateWindow2 = new Siticone.Desktop.UI.WinForms.SiticoneAnimateWindow(this.components);
-            this.btnTelaPrincipal = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel1
             // 
-            this.panel1.BackColor = System.Drawing.SystemColors.Control;
+            this.panel1.BackColor = System.Drawing.Color.Gainsboro;
             this.panel1.Controls.Add(this.btnTelaPrincipal);
-            this.panel1.Controls.Add(this.btnCadastrar);
-            this.panel1.Controls.Add(this.btnAtualizar);
+            this.panel1.Controls.Add(this.btnAjustes);
+            this.panel1.Controls.Add(this.btnAcoes);
             this.panel1.Controls.Add(this.btnLimparSelecao);
             this.panel1.Controls.Add(this.label7);
-            this.panel1.Controls.Add(this.textBox7);
-            this.panel1.Controls.Add(this.listBox1);
-            this.panel1.Controls.Add(this.textBox6);
-            this.panel1.Controls.Add(this.textBox5);
-            this.panel1.Controls.Add(this.textBox4);
-            this.panel1.Controls.Add(this.textBox3);
-            this.panel1.Controls.Add(this.textBox2);
-            this.panel1.Controls.Add(this.textBox1);
+            this.panel1.Controls.Add(this.txtPesquisa);
+            this.panel1.Controls.Add(this.lboLivros);
+            this.panel1.Controls.Add(this.txtAutor);
+            this.panel1.Controls.Add(this.txtEditor);
+            this.panel1.Controls.Add(this.txtQuantidade);
+            this.panel1.Controls.Add(this.txtGenero);
+            this.panel1.Controls.Add(this.txtISBN);
+            this.panel1.Controls.Add(this.txtTitulo);
             this.panel1.Controls.Add(this.label6);
             this.panel1.Controls.Add(this.label5);
             this.panel1.Controls.Add(this.label4);
@@ -82,35 +82,52 @@
             this.panel1.Size = new System.Drawing.Size(660, 555);
             this.panel1.TabIndex = 0;
             // 
-            // btnCadastrar
+            // btnTelaPrincipal
             // 
-            this.btnCadastrar.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnCadastrar.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnCadastrar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnCadastrar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnCadastrar.FillColor = System.Drawing.Color.MidnightBlue;
-            this.btnCadastrar.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnCadastrar.ForeColor = System.Drawing.Color.White;
-            this.btnCadastrar.Location = new System.Drawing.Point(396, 443);
-            this.btnCadastrar.Name = "btnCadastrar";
-            this.btnCadastrar.Size = new System.Drawing.Size(175, 45);
-            this.btnCadastrar.TabIndex = 17;
-            this.btnCadastrar.Text = "Cadastrar";
+            this.btnTelaPrincipal.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnTelaPrincipal.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnTelaPrincipal.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnTelaPrincipal.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnTelaPrincipal.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.btnTelaPrincipal.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnTelaPrincipal.ForeColor = System.Drawing.Color.White;
+            this.btnTelaPrincipal.Location = new System.Drawing.Point(1, 13);
+            this.btnTelaPrincipal.Name = "btnTelaPrincipal";
+            this.btnTelaPrincipal.Size = new System.Drawing.Size(175, 45);
+            this.btnTelaPrincipal.TabIndex = 18;
+            this.btnTelaPrincipal.Text = "🏚️Tela Principal";
             // 
-            // btnAtualizar
+            // btnAjustes
             // 
-            this.btnAtualizar.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnAtualizar.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnAtualizar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnAtualizar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnAtualizar.FillColor = System.Drawing.Color.MidnightBlue;
-            this.btnAtualizar.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnAtualizar.ForeColor = System.Drawing.Color.White;
-            this.btnAtualizar.Location = new System.Drawing.Point(396, 497);
-            this.btnAtualizar.Name = "btnAtualizar";
-            this.btnAtualizar.Size = new System.Drawing.Size(175, 45);
-            this.btnAtualizar.TabIndex = 16;
-            this.btnAtualizar.Text = "Atualizar Lista";
+            this.btnAjustes.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAjustes.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAjustes.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAjustes.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAjustes.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.btnAjustes.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnAjustes.ForeColor = System.Drawing.Color.White;
+            this.btnAjustes.Location = new System.Drawing.Point(395, 443);
+            this.btnAjustes.Name = "btnAjustes";
+            this.btnAjustes.Size = new System.Drawing.Size(175, 45);
+            this.btnAjustes.TabIndex = 17;
+            this.btnAjustes.Text = "✒️Cadastrar";
+            this.btnAjustes.Click += new System.EventHandler(this.btnAcoes_Click);
+            // 
+            // btnAcoes
+            // 
+            this.btnAcoes.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAcoes.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAcoes.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAcoes.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAcoes.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.btnAcoes.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnAcoes.ForeColor = System.Drawing.Color.White;
+            this.btnAcoes.Location = new System.Drawing.Point(396, 497);
+            this.btnAcoes.Name = "btnAcoes";
+            this.btnAcoes.Size = new System.Drawing.Size(175, 45);
+            this.btnAcoes.TabIndex = 16;
+            this.btnAcoes.Text = "📝Atualizar Lista";
+            this.btnAcoes.Click += new System.EventHandler(this.btnAtualizar_Click);
             // 
             // btnLimparSelecao
             // 
@@ -118,14 +135,15 @@
             this.btnLimparSelecao.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnLimparSelecao.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnLimparSelecao.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnLimparSelecao.FillColor = System.Drawing.Color.MidnightBlue;
+            this.btnLimparSelecao.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
             this.btnLimparSelecao.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.btnLimparSelecao.ForeColor = System.Drawing.Color.White;
-            this.btnLimparSelecao.Location = new System.Drawing.Point(396, 383);
+            this.btnLimparSelecao.Location = new System.Drawing.Point(396, 384);
             this.btnLimparSelecao.Name = "btnLimparSelecao";
             this.btnLimparSelecao.Size = new System.Drawing.Size(175, 45);
             this.btnLimparSelecao.TabIndex = 15;
-            this.btnLimparSelecao.Text = "Limpar Seleção";
+            this.btnLimparSelecao.Text = "🧹Limpar Seleção";
+            this.btnLimparSelecao.Click += new System.EventHandler(this.btnLimparSelecao_Click);
             // 
             // label7
             // 
@@ -137,62 +155,64 @@
             this.label7.TabIndex = 14;
             this.label7.Text = "Pesquisar Livro";
             // 
-            // textBox7
+            // txtPesquisa
             // 
-            this.textBox7.Location = new System.Drawing.Point(396, 100);
-            this.textBox7.Name = "textBox7";
-            this.textBox7.Size = new System.Drawing.Size(194, 20);
-            this.textBox7.TabIndex = 13;
+            this.txtPesquisa.Location = new System.Drawing.Point(396, 100);
+            this.txtPesquisa.Name = "txtPesquisa";
+            this.txtPesquisa.Size = new System.Drawing.Size(175, 20);
+            this.txtPesquisa.TabIndex = 13;
+            this.txtPesquisa.TextChanged += new System.EventHandler(this.txtPesquisa_TextChanged);
             // 
-            // listBox1
+            // lboLivros
             // 
-            this.listBox1.FormattingEnabled = true;
-            this.listBox1.Location = new System.Drawing.Point(396, 140);
-            this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(175, 225);
-            this.listBox1.TabIndex = 12;
+            this.lboLivros.FormattingEnabled = true;
+            this.lboLivros.Location = new System.Drawing.Point(396, 140);
+            this.lboLivros.Name = "lboLivros";
+            this.lboLivros.Size = new System.Drawing.Size(175, 225);
+            this.lboLivros.TabIndex = 12;
+            this.lboLivros.SelectedIndexChanged += new System.EventHandler(this.lboLivros_SelectedIndexChanged);
             // 
-            // textBox6
+            // txtAutor
             // 
-            this.textBox6.Location = new System.Drawing.Point(58, 181);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(194, 20);
-            this.textBox6.TabIndex = 11;
+            this.txtAutor.Location = new System.Drawing.Point(58, 181);
+            this.txtAutor.Name = "txtAutor";
+            this.txtAutor.Size = new System.Drawing.Size(194, 20);
+            this.txtAutor.TabIndex = 11;
             // 
-            // textBox5
+            // txtEditor
             // 
-            this.textBox5.Location = new System.Drawing.Point(58, 259);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(194, 20);
-            this.textBox5.TabIndex = 10;
+            this.txtEditor.Location = new System.Drawing.Point(58, 259);
+            this.txtEditor.Name = "txtEditor";
+            this.txtEditor.Size = new System.Drawing.Size(194, 20);
+            this.txtEditor.TabIndex = 10;
             // 
-            // textBox4
+            // txtQuantidade
             // 
-            this.textBox4.Location = new System.Drawing.Point(58, 342);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(194, 20);
-            this.textBox4.TabIndex = 9;
+            this.txtQuantidade.Location = new System.Drawing.Point(58, 342);
+            this.txtQuantidade.Name = "txtQuantidade";
+            this.txtQuantidade.Size = new System.Drawing.Size(194, 20);
+            this.txtQuantidade.TabIndex = 9;
             // 
-            // textBox3
+            // txtGenero
             // 
-            this.textBox3.Location = new System.Drawing.Point(57, 431);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(194, 20);
-            this.textBox3.TabIndex = 8;
+            this.txtGenero.Location = new System.Drawing.Point(57, 431);
+            this.txtGenero.Name = "txtGenero";
+            this.txtGenero.Size = new System.Drawing.Size(194, 20);
+            this.txtGenero.TabIndex = 8;
             // 
-            // textBox2
+            // txtISBN
             // 
-            this.textBox2.Location = new System.Drawing.Point(57, 505);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(194, 20);
-            this.textBox2.TabIndex = 7;
+            this.txtISBN.Location = new System.Drawing.Point(57, 505);
+            this.txtISBN.Name = "txtISBN";
+            this.txtISBN.Size = new System.Drawing.Size(194, 20);
+            this.txtISBN.TabIndex = 7;
             // 
-            // textBox1
+            // txtTitulo
             // 
-            this.textBox1.Location = new System.Drawing.Point(57, 104);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(194, 20);
-            this.textBox1.TabIndex = 6;
+            this.txtTitulo.Location = new System.Drawing.Point(57, 104);
+            this.txtTitulo.Name = "txtTitulo";
+            this.txtTitulo.Size = new System.Drawing.Size(194, 20);
+            this.txtTitulo.TabIndex = 6;
             // 
             // label6
             // 
@@ -254,21 +274,6 @@
             this.label1.TabIndex = 0;
             this.label1.Text = "Titulo";
             // 
-            // btnTelaPrincipal
-            // 
-            this.btnTelaPrincipal.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnTelaPrincipal.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnTelaPrincipal.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnTelaPrincipal.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnTelaPrincipal.FillColor = System.Drawing.Color.MidnightBlue;
-            this.btnTelaPrincipal.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnTelaPrincipal.ForeColor = System.Drawing.Color.White;
-            this.btnTelaPrincipal.Location = new System.Drawing.Point(3, 13);
-            this.btnTelaPrincipal.Name = "btnTelaPrincipal";
-            this.btnTelaPrincipal.Size = new System.Drawing.Size(175, 45);
-            this.btnTelaPrincipal.TabIndex = 18;
-            this.btnTelaPrincipal.Text = "Tela Principal";
-            // 
             // Livros
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -290,21 +295,21 @@
         private Siticone.Desktop.UI.WinForms.SiticoneAnimateWindow siticoneAnimateWindow2;
         private Siticone.Desktop.UI.WinForms.SiticoneButton btnLimparSelecao;
         private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.TextBox textBox7;
-        private System.Windows.Forms.ListBox listBox1;
-        private System.Windows.Forms.TextBox textBox6;
-        private System.Windows.Forms.TextBox textBox5;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox txtPesquisa;
+        private System.Windows.Forms.ListBox lboLivros;
+        private System.Windows.Forms.TextBox txtAutor;
+        private System.Windows.Forms.TextBox txtEditor;
+        private System.Windows.Forms.TextBox txtQuantidade;
+        private System.Windows.Forms.TextBox txtGenero;
+        private System.Windows.Forms.TextBox txtISBN;
+        private System.Windows.Forms.TextBox txtTitulo;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label2;
-        private Siticone.Desktop.UI.WinForms.SiticoneButton btnCadastrar;
-        private Siticone.Desktop.UI.WinForms.SiticoneButton btnAtualizar;
+        private Siticone.Desktop.UI.WinForms.SiticoneButton btnAjustes;
+        private Siticone.Desktop.UI.WinForms.SiticoneButton btnAcoes;
         private Siticone.Desktop.UI.WinForms.SiticoneButton btnTelaPrincipal;
     }
 }

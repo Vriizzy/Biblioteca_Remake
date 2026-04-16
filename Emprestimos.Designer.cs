@@ -48,7 +48,7 @@
             this.btnTelaPrincipal.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
             this.btnTelaPrincipal.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
             this.btnTelaPrincipal.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnTelaPrincipal.FillColor = System.Drawing.Color.MidnightBlue;
+            this.btnTelaPrincipal.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
             this.btnTelaPrincipal.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.btnTelaPrincipal.ForeColor = System.Drawing.Color.White;
             this.btnTelaPrincipal.Location = new System.Drawing.Point(14, 21);
