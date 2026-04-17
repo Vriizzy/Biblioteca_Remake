@@ -4,9 +4,20 @@
 
     partial class BibliotecaDBDataSet
     {
+        partial class FuncionariosDataTable
+        {
+        }
+
         partial class UsuariosDataTable
         {
 
+        }
+        partial class FuncionariosRow
+        {
+            public override string ToString()
+            {
+                return FuncionarioID.ToString() + " - " + NomeCompleto;
+            }
         }
 
         partial class LivrosRow

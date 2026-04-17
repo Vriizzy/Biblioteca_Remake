@@ -23,8 +23,8 @@ namespace BibliotecaRemake
         private void AtualizarLista()
         {
             lboUsuario.Items.Clear();
-            UsuariosTableAdapter LivrosDados = new UsuariosTableAdapter();
-            var dados = from linha in LivrosDados.GetData()
+            UsuariosTableAdapter UsuariosDados = new UsuariosTableAdapter();
+            var dados = from linha in UsuariosDados.GetData()
                         select linha;
             foreach (UsuariosRow dado in dados) lboUsuario.Items.Add(dado);
         }
@@ -47,59 +47,88 @@ namespace BibliotecaRemake
             btnAjustes.Text = "Atualizar Lista";
         }
 
+        private void btnAjustes_Click(object sender, EventArgs e)
+        {
+       
+            if (lboUsuario.SelectedIndex == -1)
+            {
+                MessageBox.Show("Selecione um usuário!");
+                return;
+            }
+
+       
+            UsuariosRow usuario = (UsuariosRow)lboUsuario.SelectedItem;
+
+            try
+            {
+                UsuariosTableAdapter adapter = new UsuariosTableAdapter();
+
+              
+                adapter.Update(
+                    usuario.UsuarioID,
+                    txtNome.Text,
+                    txtEmail.Text,
+                    txtTelefone.Text
+                
+                );
+
+                MessageBox.Show("Atualizado com sucesso!");
+
+                AtualizarLista();
+                LimparElementos();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Erro: " + ex.Message);
+            }
+        }
+
+        private void lboUsuario_SelectedIndexChanged(object sender, EventArgs e)
+        {
+            if (lboUsuario.SelectedItem == null) return;
+            UsuariosRow usuario = lboUsuario.SelectedItem as UsuariosRow;
+            if (usuario == null) return;
+            btnAjustes.Text = "Atualizar";
+            btnAcoes.Text = "Excluir";
+            txtNome.Text = usuario.Nome;
+            txtEmail.Text = usuario.Email;
+            txtTelefone.Text = usuario.Telefone;
+          
+        }
+
         private void btnAcoes_Click(object sender, EventArgs e)
         {
+            if (btnAcoes.Text == "Excluir")
+            {
+                if (lboUsuario.SelectedItem == null) return;
+                UsuariosRow dado = lboUsuario.SelectedItem as UsuariosRow;
+                if (dado == null) return;
+                UsuariosTableAdapter adapter = new UsuariosTableAdapter();
+                adapter.Delete(dado.UsuarioID);
+                AtualizarLista();
+                LimparElementos();
+                btnAcoes.Text = "Atualizar Lista";
+                btnAjustes.Text = "Cadastrar";
+            }
+        }
+
+        private void txtPesquisar_TextChanged(object sender, EventArgs e)
+        {
+            TextBox pesquisa = sender as TextBox;
+            if (pesquisa.Text == "")
+            {
+                AtualizarLista();
+                return;
+            }
             lboUsuario.ClearSelected();
-            if (btnAjustes.Text == "Cadastrar")
-            {
-                string nome = txtNome.Text;
-                string email = txtEmail.Text;
-                string telefone = txtTelefone.Text;
-               
-                try
-                {
-                  
-                    UsuariosTableAdapter usuario = new UsuariosTableAdapter();
-                    usuario.Insert(nome, email, telefone);
-                    AtualizarLista();
-
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("Erro de digitação");
-                }
-            }
-            else
-            {
-                if (lboUsuario.SelectedItem == null)
-                {
-                    AtualizarLista();
-                    LimparElementos();
-                    lboUsuario.ClearSelected();
-                    return;
-                }
-
-                UsuariosRow usuario = lboUsuario.SelectedItem as UsuariosRow;
-                if (usuario == null) return;
-                usuario.Nome = txtNome.Text;
-                usuario.Email = txtEmail.Text;
-                usuario.Telefone = txtTelefone.Text;
-                
-                try
-                {
-                    
-                    UsuariosTableAdapter usuario = new UsuariosTableAdapter();
-                    usuario.Update(usuario.usuarioID, usuario.Nome, usuario.Email, usuario.Telefone);
-                    btnAcoes.Text = "Cadastro";
-                    btnAjustes.Text = "Atualizar lista";
-                    AtualizarLista();
-                    LimparElementos();
-                }
-                catch
-                {
-                    "Erro de digitação");
-                }
-            }
+            lboUsuario.Items.Clear();
+            string textoDigitado = txtPesquisar.Text;
+            UsuariosTableAdapter dados = new UsuariosTableAdapter();
+            var usuarios = from linha in dados.GetData()
+                         where linha.Nome.ToLower()
+                            .Contains(textoDigitado.ToLower())
+                         select linha;
+            foreach (var usuario in usuarios) lboUsuario.Items.Add(usuario);
         }
     }
 }

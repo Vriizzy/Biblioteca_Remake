@@ -30,10 +30,15 @@
         {
             this.tcControle = new MaterialSkin.Controls.MaterialTabControl();
             this.tpTelaPrincipal = new System.Windows.Forms.TabPage();
+            this.panel4 = new System.Windows.Forms.Panel();
+            this.label4 = new System.Windows.Forms.Label();
+            this.panel3 = new System.Windows.Forms.Panel();
+            this.label2 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
             this.label1 = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.panel2 = new System.Windows.Forms.Panel();
+            this.label5 = new System.Windows.Forms.Label();
             this.btnUsuario = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.btnEmprestimos = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.btnErro = new Siticone.Desktop.UI.WinForms.SiticoneButton();
@@ -44,18 +49,13 @@
             this.tpUsuario = new System.Windows.Forms.TabPage();
             this.tpFuncionarios = new System.Windows.Forms.TabPage();
             this.tpEmprestimos = new System.Windows.Forms.TabPage();
-            this.panel3 = new System.Windows.Forms.Panel();
-            this.label2 = new System.Windows.Forms.Label();
-            this.panel4 = new System.Windows.Forms.Panel();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
             this.tcControle.SuspendLayout();
             this.tpTelaPrincipal.SuspendLayout();
+            this.panel4.SuspendLayout();
+            this.panel3.SuspendLayout();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel2.SuspendLayout();
-            this.panel3.SuspendLayout();
-            this.panel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // tcControle
@@ -88,6 +88,52 @@
             this.tpTelaPrincipal.Size = new System.Drawing.Size(792, 424);
             this.tpTelaPrincipal.TabIndex = 0;
             this.tpTelaPrincipal.Text = "Tela Principal";
+            // 
+            // panel4
+            // 
+            this.panel4.BackColor = System.Drawing.Color.Gainsboro;
+            this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel4.Controls.Add(this.label4);
+            this.panel4.ForeColor = System.Drawing.SystemColors.MenuText;
+            this.panel4.Location = new System.Drawing.Point(574, 93);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(180, 331);
+            this.panel4.TabIndex = 12;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.BackColor = System.Drawing.Color.Gainsboro;
+            this.label4.Font = new System.Drawing.Font("Century Gothic", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.label4.Location = new System.Drawing.Point(-8, 0);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(196, 39);
+            this.label4.TabIndex = 13;
+            this.label4.Text = "Mensagens";
+            // 
+            // panel3
+            // 
+            this.panel3.BackColor = System.Drawing.Color.Gainsboro;
+            this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel3.Controls.Add(this.label2);
+            this.panel3.ForeColor = System.Drawing.SystemColors.MenuText;
+            this.panel3.Location = new System.Drawing.Point(332, 93);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(180, 331);
+            this.panel3.TabIndex = 11;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.BackColor = System.Drawing.Color.Gainsboro;
+            this.label2.Font = new System.Drawing.Font("Century Gothic", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.label2.Location = new System.Drawing.Point(24, -1);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(127, 39);
+            this.label2.TabIndex = 12;
+            this.label2.Text = "Tarefas";
             // 
             // panel1
             // 
@@ -135,6 +181,16 @@
             this.panel2.Name = "panel2";
             this.panel2.Size = new System.Drawing.Size(212, 366);
             this.panel2.TabIndex = 10;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.ForeColor = System.Drawing.Color.Transparent;
+            this.label5.Location = new System.Drawing.Point(66, 15);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(75, 13);
+            this.label5.TabIndex = 6;
+            this.label5.Text = "--Navegação--";
             // 
             // btnUsuario
             // 
@@ -271,62 +327,6 @@
             this.tpEmprestimos.Text = "Emprestimos";
             this.tpEmprestimos.UseVisualStyleBackColor = true;
             // 
-            // panel3
-            // 
-            this.panel3.BackColor = System.Drawing.Color.Gainsboro;
-            this.panel3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel3.Controls.Add(this.label2);
-            this.panel3.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.panel3.Location = new System.Drawing.Point(332, 93);
-            this.panel3.Name = "panel3";
-            this.panel3.Size = new System.Drawing.Size(180, 331);
-            this.panel3.TabIndex = 11;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.BackColor = System.Drawing.Color.Gainsboro;
-            this.label2.Font = new System.Drawing.Font("Century Gothic", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
-            this.label2.Location = new System.Drawing.Point(24, -1);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(127, 39);
-            this.label2.TabIndex = 12;
-            this.label2.Text = "Tarefas";
-            // 
-            // panel4
-            // 
-            this.panel4.BackColor = System.Drawing.Color.Gainsboro;
-            this.panel4.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.panel4.Controls.Add(this.label4);
-            this.panel4.ForeColor = System.Drawing.SystemColors.MenuText;
-            this.panel4.Location = new System.Drawing.Point(574, 93);
-            this.panel4.Name = "panel4";
-            this.panel4.Size = new System.Drawing.Size(180, 331);
-            this.panel4.TabIndex = 12;
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.BackColor = System.Drawing.Color.Gainsboro;
-            this.label4.Font = new System.Drawing.Font("Century Gothic", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
-            this.label4.Location = new System.Drawing.Point(-8, 0);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(196, 39);
-            this.label4.TabIndex = 13;
-            this.label4.Text = "Mensagens";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.ForeColor = System.Drawing.Color.Transparent;
-            this.label5.Location = new System.Drawing.Point(66, 15);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(75, 13);
-            this.label5.TabIndex = 6;
-            this.label5.Text = "--Navegação--";
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -334,18 +334,19 @@
             this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.tcControle);
             this.Name = "Form1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
             this.tcControle.ResumeLayout(false);
             this.tpTelaPrincipal.ResumeLayout(false);
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
+            this.panel3.ResumeLayout(false);
+            this.panel3.PerformLayout();
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
-            this.panel3.ResumeLayout(false);
-            this.panel3.PerformLayout();
-            this.panel4.ResumeLayout(false);
-            this.panel4.PerformLayout();
             this.ResumeLayout(false);
 
         }

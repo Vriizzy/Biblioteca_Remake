@@ -95,6 +95,7 @@
             this.btnAjustes.Size = new System.Drawing.Size(175, 45);
             this.btnAjustes.TabIndex = 35;
             this.btnAjustes.Text = "Cadastrar";
+            this.btnAjustes.Click += new System.EventHandler(this.btnAjustes_Click);
             // 
             // btnAcoes
             // 
@@ -144,6 +145,7 @@
             this.txtPesquisar.Name = "txtPesquisar";
             this.txtPesquisar.Size = new System.Drawing.Size(175, 20);
             this.txtPesquisar.TabIndex = 31;
+            this.txtPesquisar.TextChanged += new System.EventHandler(this.txtPesquisar_TextChanged);
             // 
             // lboUsuario
             // 
@@ -152,6 +154,7 @@
             this.lboUsuario.Name = "lboUsuario";
             this.lboUsuario.Size = new System.Drawing.Size(175, 225);
             this.lboUsuario.TabIndex = 30;
+            this.lboUsuario.SelectedIndexChanged += new System.EventHandler(this.lboUsuario_SelectedIndexChanged);
             // 
             // txtEmail
             // 

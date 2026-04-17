@@ -28,57 +28,59 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.btnCadastrar = new Siticone.Desktop.UI.WinForms.SiticoneButton();
-            this.btnAtualizar = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.btnAjustes = new Siticone.Desktop.UI.WinForms.SiticoneButton();
+            this.btnAcoes = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.btnLimparSelecao = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.label7 = new System.Windows.Forms.Label();
             this.textBox7 = new System.Windows.Forms.TextBox();
-            this.listBox1 = new System.Windows.Forms.ListBox();
-            this.textBox6 = new System.Windows.Forms.TextBox();
-            this.textBox5 = new System.Windows.Forms.TextBox();
-            this.textBox4 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.lboFuncionarios = new System.Windows.Forms.ListBox();
+            this.txtSenhaHash = new System.Windows.Forms.TextBox();
+            this.txtNomeCompleto = new System.Windows.Forms.TextBox();
+            this.txtCargo = new System.Windows.Forms.TextBox();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.txtNomedeUsuario = new System.Windows.Forms.TextBox();
             this.label6 = new System.Windows.Forms.Label();
             this.label5 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label1 = new System.Windows.Forms.Label();
-            this.textBox8 = new System.Windows.Forms.TextBox();
+            this.txtAtivo = new System.Windows.Forms.TextBox();
             this.label8 = new System.Windows.Forms.Label();
             this.btnTelaPrincipal = new Siticone.Desktop.UI.WinForms.SiticoneButton();
             this.panel1 = new System.Windows.Forms.Panel();
             this.SuspendLayout();
             // 
-            // btnCadastrar
+            // btnAjustes
             // 
-            this.btnCadastrar.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnCadastrar.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnCadastrar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnCadastrar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnCadastrar.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
-            this.btnCadastrar.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnCadastrar.ForeColor = System.Drawing.Color.White;
-            this.btnCadastrar.Location = new System.Drawing.Point(394, 427);
-            this.btnCadastrar.Name = "btnCadastrar";
-            this.btnCadastrar.Size = new System.Drawing.Size(175, 45);
-            this.btnCadastrar.TabIndex = 35;
-            this.btnCadastrar.Text = "Cadastrar";
+            this.btnAjustes.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAjustes.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAjustes.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAjustes.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAjustes.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.btnAjustes.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnAjustes.ForeColor = System.Drawing.Color.White;
+            this.btnAjustes.Location = new System.Drawing.Point(394, 427);
+            this.btnAjustes.Name = "btnAjustes";
+            this.btnAjustes.Size = new System.Drawing.Size(175, 45);
+            this.btnAjustes.TabIndex = 35;
+            this.btnAjustes.Text = "Cadastrar";
+            this.btnAjustes.Click += new System.EventHandler(this.btnAjustes_Click);
             // 
-            // btnAtualizar
+            // btnAcoes
             // 
-            this.btnAtualizar.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnAtualizar.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnAtualizar.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnAtualizar.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnAtualizar.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
-            this.btnAtualizar.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.btnAtualizar.ForeColor = System.Drawing.Color.White;
-            this.btnAtualizar.Location = new System.Drawing.Point(394, 481);
-            this.btnAtualizar.Name = "btnAtualizar";
-            this.btnAtualizar.Size = new System.Drawing.Size(175, 45);
-            this.btnAtualizar.TabIndex = 34;
-            this.btnAtualizar.Text = "Atualizar Lista";
+            this.btnAcoes.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAcoes.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAcoes.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAcoes.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAcoes.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(68)))), ((int)(((byte)(158)))), ((int)(((byte)(250)))));
+            this.btnAcoes.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.btnAcoes.ForeColor = System.Drawing.Color.White;
+            this.btnAcoes.Location = new System.Drawing.Point(394, 481);
+            this.btnAcoes.Name = "btnAcoes";
+            this.btnAcoes.Size = new System.Drawing.Size(175, 45);
+            this.btnAcoes.TabIndex = 34;
+            this.btnAcoes.Text = "Atualizar Lista";
+            this.btnAcoes.Click += new System.EventHandler(this.btnAcoes_Click);
             // 
             // btnLimparSelecao
             // 
@@ -94,6 +96,7 @@
             this.btnLimparSelecao.Size = new System.Drawing.Size(175, 45);
             this.btnLimparSelecao.TabIndex = 33;
             this.btnLimparSelecao.Text = "Limpar Seleção";
+            this.btnLimparSelecao.Click += new System.EventHandler(this.btnLimparSelecao_Click);
             // 
             // label7
             // 
@@ -112,48 +115,49 @@
             this.textBox7.Size = new System.Drawing.Size(175, 20);
             this.textBox7.TabIndex = 31;
             // 
-            // listBox1
+            // lboFuncionarios
             // 
-            this.listBox1.FormattingEnabled = true;
-            this.listBox1.Location = new System.Drawing.Point(394, 124);
-            this.listBox1.Name = "listBox1";
-            this.listBox1.Size = new System.Drawing.Size(175, 225);
-            this.listBox1.TabIndex = 30;
+            this.lboFuncionarios.FormattingEnabled = true;
+            this.lboFuncionarios.Location = new System.Drawing.Point(394, 124);
+            this.lboFuncionarios.Name = "lboFuncionarios";
+            this.lboFuncionarios.Size = new System.Drawing.Size(175, 225);
+            this.lboFuncionarios.TabIndex = 30;
+            this.lboFuncionarios.SelectedIndexChanged += new System.EventHandler(this.lboFuncionarios_SelectedIndexChanged);
             // 
-            // textBox6
+            // txtSenhaHash
             // 
-            this.textBox6.Location = new System.Drawing.Point(51, 176);
-            this.textBox6.Name = "textBox6";
-            this.textBox6.Size = new System.Drawing.Size(194, 20);
-            this.textBox6.TabIndex = 29;
+            this.txtSenhaHash.Location = new System.Drawing.Point(51, 176);
+            this.txtSenhaHash.Name = "txtSenhaHash";
+            this.txtSenhaHash.Size = new System.Drawing.Size(194, 20);
+            this.txtSenhaHash.TabIndex = 29;
             // 
-            // textBox5
+            // txtNomeCompleto
             // 
-            this.textBox5.Location = new System.Drawing.Point(51, 254);
-            this.textBox5.Name = "textBox5";
-            this.textBox5.Size = new System.Drawing.Size(194, 20);
-            this.textBox5.TabIndex = 28;
+            this.txtNomeCompleto.Location = new System.Drawing.Point(51, 254);
+            this.txtNomeCompleto.Name = "txtNomeCompleto";
+            this.txtNomeCompleto.Size = new System.Drawing.Size(194, 20);
+            this.txtNomeCompleto.TabIndex = 28;
             // 
-            // textBox4
+            // txtCargo
             // 
-            this.textBox4.Location = new System.Drawing.Point(51, 337);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(194, 20);
-            this.textBox4.TabIndex = 27;
+            this.txtCargo.Location = new System.Drawing.Point(51, 337);
+            this.txtCargo.Name = "txtCargo";
+            this.txtCargo.Size = new System.Drawing.Size(194, 20);
+            this.txtCargo.TabIndex = 27;
             // 
-            // textBox3
+            // txtEmail
             // 
-            this.textBox3.Location = new System.Drawing.Point(50, 426);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(194, 20);
-            this.textBox3.TabIndex = 26;
+            this.txtEmail.Location = new System.Drawing.Point(50, 426);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.Size = new System.Drawing.Size(194, 20);
+            this.txtEmail.TabIndex = 26;
             // 
-            // textBox1
+            // txtNomedeUsuario
             // 
-            this.textBox1.Location = new System.Drawing.Point(50, 99);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(194, 20);
-            this.textBox1.TabIndex = 24;
+            this.txtNomedeUsuario.Location = new System.Drawing.Point(50, 99);
+            this.txtNomedeUsuario.Name = "txtNomedeUsuario";
+            this.txtNomedeUsuario.Size = new System.Drawing.Size(194, 20);
+            this.txtNomedeUsuario.TabIndex = 24;
             // 
             // label6
             // 
@@ -205,12 +209,12 @@
             this.label1.TabIndex = 18;
             this.label1.Text = "Nome de Usuario";
             // 
-            // textBox8
+            // txtAtivo
             // 
-            this.textBox8.Location = new System.Drawing.Point(51, 510);
-            this.textBox8.Name = "textBox8";
-            this.textBox8.Size = new System.Drawing.Size(193, 20);
-            this.textBox8.TabIndex = 47;
+            this.txtAtivo.Location = new System.Drawing.Point(51, 510);
+            this.txtAtivo.Name = "txtAtivo";
+            this.txtAtivo.Size = new System.Drawing.Size(193, 20);
+            this.txtAtivo.TabIndex = 47;
             // 
             // label8
             // 
@@ -236,7 +240,6 @@
             this.btnTelaPrincipal.Size = new System.Drawing.Size(175, 45);
             this.btnTelaPrincipal.TabIndex = 48;
             this.btnTelaPrincipal.Text = "Tela Principal";
-            this.btnTelaPrincipal.Click += new System.EventHandler(this.btnTelaPrincipal_Click);
             // 
             // panel1
             // 
@@ -251,19 +254,19 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.btnTelaPrincipal);
-            this.Controls.Add(this.textBox8);
+            this.Controls.Add(this.txtAtivo);
             this.Controls.Add(this.label8);
-            this.Controls.Add(this.btnCadastrar);
-            this.Controls.Add(this.btnAtualizar);
+            this.Controls.Add(this.btnAjustes);
+            this.Controls.Add(this.btnAcoes);
             this.Controls.Add(this.btnLimparSelecao);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.textBox7);
-            this.Controls.Add(this.listBox1);
-            this.Controls.Add(this.textBox6);
-            this.Controls.Add(this.textBox5);
-            this.Controls.Add(this.textBox4);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.lboFuncionarios);
+            this.Controls.Add(this.txtSenhaHash);
+            this.Controls.Add(this.txtNomeCompleto);
+            this.Controls.Add(this.txtCargo);
+            this.Controls.Add(this.txtEmail);
+            this.Controls.Add(this.txtNomedeUsuario);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
@@ -272,7 +275,6 @@
             this.Controls.Add(this.panel1);
             this.Name = "Funcionarioscs";
             this.Size = new System.Drawing.Size(629, 566);
-            this.Load += new System.EventHandler(this.Funcionarioscs_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -280,23 +282,23 @@
 
         #endregion
 
-        private Siticone.Desktop.UI.WinForms.SiticoneButton btnCadastrar;
-        private Siticone.Desktop.UI.WinForms.SiticoneButton btnAtualizar;
+        private Siticone.Desktop.UI.WinForms.SiticoneButton btnAjustes;
+        private Siticone.Desktop.UI.WinForms.SiticoneButton btnAcoes;
         private Siticone.Desktop.UI.WinForms.SiticoneButton btnLimparSelecao;
         private System.Windows.Forms.Label label7;
         private System.Windows.Forms.TextBox textBox7;
-        private System.Windows.Forms.ListBox listBox1;
-        private System.Windows.Forms.TextBox textBox6;
-        private System.Windows.Forms.TextBox textBox5;
-        private System.Windows.Forms.TextBox textBox4;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.ListBox lboFuncionarios;
+        private System.Windows.Forms.TextBox txtSenhaHash;
+        private System.Windows.Forms.TextBox txtNomeCompleto;
+        private System.Windows.Forms.TextBox txtCargo;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.TextBox txtNomedeUsuario;
         private System.Windows.Forms.Label label6;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.TextBox textBox8;
+        private System.Windows.Forms.TextBox txtAtivo;
         private System.Windows.Forms.Label label8;
         private Siticone.Desktop.UI.WinForms.SiticoneButton btnTelaPrincipal;
         private System.Windows.Forms.Panel panel1;
