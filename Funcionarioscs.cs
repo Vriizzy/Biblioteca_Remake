@@ -52,49 +52,66 @@ namespace BibliotecaRemake
 
         private void btnAjustes_Click(object sender, EventArgs e)
         {
-            //FALTA INSERT  
-            if (lboFuncionarios.SelectedIndex == -1)
+            if (btnAjustes.Text == "Cadastrar")
             {
-                MessageBox.Show("Selecione um funcionario!");
-                return;
+                try
+                {
+                    FuncionariosTableAdapter funcionarios = new FuncionariosTableAdapter();
+
+                    funcionarios.Insert(
+                        txtNomedeUsuario.Text,
+                        txtSenhaHash.Text,
+                        txtNomeCompleto.Text,
+                        txtCargo.Text,
+                        txtEmail.Text,
+                        bool.Parse(txtAtivo.Text)
+                    );
+
+                    LimparElementos();
+                    AtualizarLista();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
             }
 
-
-            FuncionariosRow funcionario = (FuncionariosRow)lboFuncionarios.SelectedItem;
-
-            try
+            else if (btnAjustes.Text == "Atualizar")
             {
-                FuncionariosTableAdapter adapter = new FuncionariosTableAdapter();
-                bool ativo = txtAtivo.Text == "1" || txtAtivo.Text.ToLower() == "true";
+                if (lboFuncionarios.SelectedItem == null) return;
 
+                FuncionariosRow funcionario = lboFuncionarios.SelectedItem as FuncionariosRow;
+                if (funcionario == null) return;
 
-                adapter.Update(
+                try
+                {
+                    FuncionariosTableAdapter funcionarios = new FuncionariosTableAdapter();
 
-                     
+                    funcionarios.Update(
+                        funcionario.FuncionarioID,
+                        txtNomedeUsuario.Text,
+                        txtSenhaHash.Text,
+                        txtNomeCompleto.Text,
+                        txtCargo.Text,
+                        txtEmail.Text,
+                        bool.Parse(txtAtivo.Text)
+                    );
 
-                funcionario.FuncionarioID,
-                    txtNomedeUsuario.Text,
-                    txtSenhaHash.Text,
-                    txtNomeCompleto.Text,
-                    txtCargo.Text,
-                    txtEmail.Text,
-                    ativo
-               
+                    MessageBox.Show("Atualizado com sucesso!");
 
-                );
+                    btnAjustes.Text = "Cadastrar";
 
-                MessageBox.Show("Atualizado com sucesso!");
-
-                AtualizarLista();
-                LimparElementos();
+                    LimparElementos();
+                    AtualizarLista();
+                    lboFuncionarios.ClearSelected();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
             }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Erro: " + ex.Message);
-            }
-
-
-        }
+            } 
+        
 
         private void lboFuncionarios_SelectedIndexChanged(object sender, EventArgs e)
         {

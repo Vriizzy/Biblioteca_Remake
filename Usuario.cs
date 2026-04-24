@@ -49,37 +49,56 @@ namespace BibliotecaRemake
 
         private void btnAjustes_Click(object sender, EventArgs e)
         {
-       
-            if (lboUsuario.SelectedIndex == -1)
+
+            if (btnAjustes.Text == "Cadastrar")
             {
-                MessageBox.Show("Selecione um usuário!");
-                return;
+                try
+                {
+                    UsuariosTableAdapter usuarios = new UsuariosTableAdapter();
+
+                    usuarios.Insert(
+                        txtNome.Text,
+                        txtEmail.Text,
+                        txtTelefone.Text
+                    );
+
+                    LimparElementos();
+                    AtualizarLista();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
             }
-
-       
-            UsuariosRow usuario = (UsuariosRow)lboUsuario.SelectedItem;
-
-            try
+            else if (btnAjustes.Text == "Atualizar")
             {
-                UsuariosTableAdapter adapter = new UsuariosTableAdapter();
+                if (lboUsuario.SelectedItem == null) return;
 
-              
-                adapter.Update(
-                    usuario.UsuarioID,
-                    txtNome.Text,
-                    txtEmail.Text,
-                    txtTelefone.Text
-                
-                );
+                UsuariosRow usuario = lboUsuario.SelectedItem as UsuariosRow;
+                if (usuario == null) return;
 
-                MessageBox.Show("Atualizado com sucesso!");
+                try
+                {
+                    UsuariosTableAdapter usuarios = new UsuariosTableAdapter();
+                    usuarios.Update(
+                        usuario.UsuarioID,
+                        txtNome.Text,
+                        txtEmail.Text,
+                        txtTelefone.Text
+                    );
 
-                AtualizarLista();
-                LimparElementos();
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Erro: " + ex.Message);
+                    MessageBox.Show("Atualizado com sucesso!");
+
+                    btnAjustes.Text = "Cadastrar";
+
+                    LimparElementos();
+                    AtualizarLista();
+                    lboUsuario .ClearSelected();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show(ex.Message);
+                }
             }
         }
 

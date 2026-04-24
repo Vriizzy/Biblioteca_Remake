@@ -18,6 +18,7 @@ namespace BibliotecaRemake
         private Usuario usuario;
         private Funcionarioscs funcionarios;
         private Emprestimos emprestimos;
+        private Consulta consulta;
 
 
         public Form1()
@@ -48,7 +49,7 @@ namespace BibliotecaRemake
             emprestimos = new Emprestimos();
             emprestimos.Dock = DockStyle.Fill;
             tpEmprestimos.Controls.Add(emprestimos);
-            emprestimos.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
+           
         }
 
         private void VoltarTelaPrincipal (object quemChama, EventArgs evento)
@@ -104,14 +105,26 @@ namespace BibliotecaRemake
         private void btnEmprestimos_Click(object sender, EventArgs e)
         {
           
-            if (emprestimos != null)
-                emprestimos.Dispose();
-            emprestimos = null;
-            tpEmprestimos.Controls.Clear();
-            emprestimos = new Emprestimos();
-            emprestimos.Controls.Find("btnTelaPrincipal", true).First().Click += VoltarTelaPrincipal;
-            tpEmprestimos.Controls.Add(emprestimos);
             tcControle.SelectTab(tpEmprestimos);
+        }
+
+        private void btnEmprestar_Click(object sender, EventArgs e)
+        {
+            if (emprestimos == null)
+                emprestimos.Dispose();
+            emprestimos = new Emprestimos();
+            emprestimos.Dock = DockStyle.Fill;
+            tcEmprestimo.SelectTab(tpEmprestar);
+            tpEmprestar.Controls.Add(emprestimos);
+        }
+
+        private void btnConsultar_Click(object sender, EventArgs e)
+        {
+            if (consulta != null) consulta.Dispose();
+            consulta = null;
+            consulta = new Consulta();
+            tpConsulta.Controls.Add(consulta);
+            tcEmprestimo.SelectTab(tpConsulta);
         }
     }
 }

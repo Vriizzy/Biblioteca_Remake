@@ -1,9 +1,41 @@
-﻿namespace BibliotecaRemake
+﻿
+    using BibliotecaRemake.BibliotecaDBDataSetTableAdapters;
+using System.Linq;
+namespace BibliotecaRemake
 {
 
 
     partial class BibliotecaDBDataSet
     {
+
+        partial class RequisicoesRow
+        {
+            public string Devolucao
+            {
+                get
+                {
+                    try
+                    {
+                        return DataDevolucao.ToString();
+                    }
+                    catch
+                    {
+                        return "Devolvido";
+                    }
+                }
+            }
+            public override string ToString()
+            {
+                LivrosTableAdapter livros = new LivrosTableAdapter();
+                LivrosRow livro = (from linha in livros.GetData()
+                                   where linha.LivroID == this.LivroID
+                                   select linha).FirstOrDefault();
+                return livro.Titulo;
+            }
+        }
+
+
+
         partial class FuncionariosDataTable
         {
         }
@@ -19,6 +51,8 @@
                 return FuncionarioID.ToString() + " - " + NomeCompleto;
             }
         }
+
+
 
         partial class LivrosRow
         {

@@ -49,6 +49,19 @@
             this.tpUsuario = new System.Windows.Forms.TabPage();
             this.tpFuncionarios = new System.Windows.Forms.TabPage();
             this.tpEmprestimos = new System.Windows.Forms.TabPage();
+            this.tableLayoutPanel1 = new System.Windows.Forms.TableLayoutPanel();
+            this.tcEmprestimo = new MaterialSkin.Controls.MaterialTabControl();
+            this.tpPrincipal = new System.Windows.Forms.TabPage();
+            this.label3 = new System.Windows.Forms.Label();
+            this.tpEmprestar = new System.Windows.Forms.TabPage();
+            this.tpDevolver = new System.Windows.Forms.TabPage();
+            this.tpConsulta = new System.Windows.Forms.TabPage();
+            this.tableLayoutPanel2 = new System.Windows.Forms.TableLayoutPanel();
+            this.btnDevolver = new System.Windows.Forms.Button();
+            this.btnEmprestar = new System.Windows.Forms.Button();
+            this.btnConsultar = new System.Windows.Forms.Button();
+            this.btnSelecionar = new System.Windows.Forms.Button();
+            this.tabPage5 = new System.Windows.Forms.TabPage();
             this.tcControle.SuspendLayout();
             this.tpTelaPrincipal.SuspendLayout();
             this.panel4.SuspendLayout();
@@ -56,6 +69,11 @@
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.panel2.SuspendLayout();
+            this.tpEmprestimos.SuspendLayout();
+            this.tableLayoutPanel1.SuspendLayout();
+            this.tcEmprestimo.SuspendLayout();
+            this.tpPrincipal.SuspendLayout();
+            this.tableLayoutPanel2.SuspendLayout();
             this.SuspendLayout();
             // 
             // tcControle
@@ -66,6 +84,7 @@
             this.tcControle.Controls.Add(this.tpUsuario);
             this.tcControle.Controls.Add(this.tpFuncionarios);
             this.tcControle.Controls.Add(this.tpEmprestimos);
+            this.tcControle.Controls.Add(this.tabPage5);
             this.tcControle.Depth = 0;
             this.tcControle.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tcControle.Location = new System.Drawing.Point(0, 0);
@@ -319,6 +338,7 @@
             // 
             // tpEmprestimos
             // 
+            this.tpEmprestimos.Controls.Add(this.tableLayoutPanel1);
             this.tpEmprestimos.Location = new System.Drawing.Point(4, 22);
             this.tpEmprestimos.Name = "tpEmprestimos";
             this.tpEmprestimos.Padding = new System.Windows.Forms.Padding(3);
@@ -326,6 +346,158 @@
             this.tpEmprestimos.TabIndex = 5;
             this.tpEmprestimos.Text = "Emprestimos";
             this.tpEmprestimos.UseVisualStyleBackColor = true;
+            // 
+            // tableLayoutPanel1
+            // 
+            this.tableLayoutPanel1.ColumnCount = 1;
+            this.tableLayoutPanel1.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tableLayoutPanel1.Controls.Add(this.tcEmprestimo, 0, 1);
+            this.tableLayoutPanel1.Controls.Add(this.tableLayoutPanel2, 0, 0);
+            this.tableLayoutPanel1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanel1.Location = new System.Drawing.Point(3, 3);
+            this.tableLayoutPanel1.Name = "tableLayoutPanel1";
+            this.tableLayoutPanel1.RowCount = 2;
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 10.76555F));
+            this.tableLayoutPanel1.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 89.23445F));
+            this.tableLayoutPanel1.Size = new System.Drawing.Size(786, 418);
+            this.tableLayoutPanel1.TabIndex = 1;
+            // 
+            // tcEmprestimo
+            // 
+            this.tcEmprestimo.Controls.Add(this.tpPrincipal);
+            this.tcEmprestimo.Controls.Add(this.tpEmprestar);
+            this.tcEmprestimo.Controls.Add(this.tpDevolver);
+            this.tcEmprestimo.Controls.Add(this.tpConsulta);
+            this.tcEmprestimo.Depth = 0;
+            this.tcEmprestimo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tcEmprestimo.Location = new System.Drawing.Point(3, 48);
+            this.tcEmprestimo.MouseState = MaterialSkin.MouseState.HOVER;
+            this.tcEmprestimo.Name = "tcEmprestimo";
+            this.tcEmprestimo.SelectedIndex = 0;
+            this.tcEmprestimo.Size = new System.Drawing.Size(780, 367);
+            this.tcEmprestimo.TabIndex = 0;
+            // 
+            // tpPrincipal
+            // 
+            this.tpPrincipal.Controls.Add(this.label3);
+            this.tpPrincipal.Location = new System.Drawing.Point(4, 22);
+            this.tpPrincipal.Name = "tpPrincipal";
+            this.tpPrincipal.Padding = new System.Windows.Forms.Padding(3);
+            this.tpPrincipal.Size = new System.Drawing.Size(772, 341);
+            this.tpPrincipal.TabIndex = 0;
+            this.tpPrincipal.Text = "Principal";
+            this.tpPrincipal.UseVisualStyleBackColor = true;
+            // 
+            // label3
+            // 
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Microsoft Sans Serif", 27.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(138, 145);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(487, 42);
+            this.label3.TabIndex = 0;
+            this.label3.Text = "Selecione uma opção acima";
+            // 
+            // tpEmprestar
+            // 
+            this.tpEmprestar.Location = new System.Drawing.Point(4, 22);
+            this.tpEmprestar.Name = "tpEmprestar";
+            this.tpEmprestar.Padding = new System.Windows.Forms.Padding(3);
+            this.tpEmprestar.Size = new System.Drawing.Size(772, 341);
+            this.tpEmprestar.TabIndex = 1;
+            this.tpEmprestar.Text = "Emprestar";
+            this.tpEmprestar.UseVisualStyleBackColor = true;
+            // 
+            // tpDevolver
+            // 
+            this.tpDevolver.Location = new System.Drawing.Point(4, 22);
+            this.tpDevolver.Name = "tpDevolver";
+            this.tpDevolver.Padding = new System.Windows.Forms.Padding(3);
+            this.tpDevolver.Size = new System.Drawing.Size(772, 341);
+            this.tpDevolver.TabIndex = 2;
+            this.tpDevolver.Text = "Devolver";
+            this.tpDevolver.UseVisualStyleBackColor = true;
+            // 
+            // tpConsulta
+            // 
+            this.tpConsulta.Location = new System.Drawing.Point(4, 22);
+            this.tpConsulta.Name = "tpConsulta";
+            this.tpConsulta.Padding = new System.Windows.Forms.Padding(3);
+            this.tpConsulta.Size = new System.Drawing.Size(772, 341);
+            this.tpConsulta.TabIndex = 3;
+            this.tpConsulta.Text = "Consultar";
+            this.tpConsulta.UseVisualStyleBackColor = true;
+            // 
+            // tableLayoutPanel2
+            // 
+            this.tableLayoutPanel2.ColumnCount = 4;
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 25F));
+            this.tableLayoutPanel2.Controls.Add(this.btnDevolver, 3, 0);
+            this.tableLayoutPanel2.Controls.Add(this.btnEmprestar, 2, 0);
+            this.tableLayoutPanel2.Controls.Add(this.btnConsultar, 1, 0);
+            this.tableLayoutPanel2.Controls.Add(this.btnSelecionar, 0, 0);
+            this.tableLayoutPanel2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tableLayoutPanel2.Location = new System.Drawing.Point(3, 3);
+            this.tableLayoutPanel2.Name = "tableLayoutPanel2";
+            this.tableLayoutPanel2.RowCount = 1;
+            this.tableLayoutPanel2.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tableLayoutPanel2.Size = new System.Drawing.Size(780, 39);
+            this.tableLayoutPanel2.TabIndex = 1;
+            // 
+            // btnDevolver
+            // 
+            this.btnDevolver.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnDevolver.Location = new System.Drawing.Point(588, 3);
+            this.btnDevolver.Name = "btnDevolver";
+            this.btnDevolver.Size = new System.Drawing.Size(189, 33);
+            this.btnDevolver.TabIndex = 3;
+            this.btnDevolver.Text = "Devolver";
+            this.btnDevolver.UseVisualStyleBackColor = true;
+            // 
+            // btnEmprestar
+            // 
+            this.btnEmprestar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnEmprestar.Location = new System.Drawing.Point(393, 3);
+            this.btnEmprestar.Name = "btnEmprestar";
+            this.btnEmprestar.Size = new System.Drawing.Size(189, 33);
+            this.btnEmprestar.TabIndex = 2;
+            this.btnEmprestar.Text = "Emprestar";
+            this.btnEmprestar.UseVisualStyleBackColor = true;
+            this.btnEmprestar.Click += new System.EventHandler(this.btnEmprestar_Click);
+            // 
+            // btnConsultar
+            // 
+            this.btnConsultar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnConsultar.Location = new System.Drawing.Point(198, 3);
+            this.btnConsultar.Name = "btnConsultar";
+            this.btnConsultar.Size = new System.Drawing.Size(189, 33);
+            this.btnConsultar.TabIndex = 1;
+            this.btnConsultar.Text = "Consultar";
+            this.btnConsultar.UseVisualStyleBackColor = true;
+            this.btnConsultar.Click += new System.EventHandler(this.btnConsultar_Click);
+            // 
+            // btnSelecionar
+            // 
+            this.btnSelecionar.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.btnSelecionar.Location = new System.Drawing.Point(3, 3);
+            this.btnSelecionar.Name = "btnSelecionar";
+            this.btnSelecionar.Size = new System.Drawing.Size(189, 33);
+            this.btnSelecionar.TabIndex = 0;
+            this.btnSelecionar.Text = "Selecionar";
+            this.btnSelecionar.UseVisualStyleBackColor = true;
+            // 
+            // tabPage5
+            // 
+            this.tabPage5.Location = new System.Drawing.Point(4, 22);
+            this.tabPage5.Name = "tabPage5";
+            this.tabPage5.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage5.Size = new System.Drawing.Size(792, 424);
+            this.tabPage5.TabIndex = 6;
+            this.tabPage5.Text = "tabPage5";
+            this.tabPage5.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
@@ -347,6 +519,12 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.panel2.ResumeLayout(false);
             this.panel2.PerformLayout();
+            this.tpEmprestimos.ResumeLayout(false);
+            this.tableLayoutPanel1.ResumeLayout(false);
+            this.tcEmprestimo.ResumeLayout(false);
+            this.tpPrincipal.ResumeLayout(false);
+            this.tpPrincipal.PerformLayout();
+            this.tableLayoutPanel2.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -374,6 +552,19 @@
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label5;
+        private MaterialSkin.Controls.MaterialTabControl tcEmprestimo;
+        private System.Windows.Forms.TabPage tpPrincipal;
+        private System.Windows.Forms.TabPage tpEmprestar;
+        private System.Windows.Forms.TabPage tpDevolver;
+        private System.Windows.Forms.TabPage tpConsulta;
+        private System.Windows.Forms.TabPage tabPage5;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel1;
+        private System.Windows.Forms.TableLayoutPanel tableLayoutPanel2;
+        private System.Windows.Forms.Button btnSelecionar;
+        private System.Windows.Forms.Button btnDevolver;
+        private System.Windows.Forms.Button btnEmprestar;
+        private System.Windows.Forms.Button btnConsultar;
+        private System.Windows.Forms.Label label3;
     }
 }
 
