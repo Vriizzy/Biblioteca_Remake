@@ -51,5 +51,10 @@ namespace BibliotecaRemake
 
             MessageBox.Show($"o emprestimo ficou para ser devolvido no dia {DateTime.Now.AddDays(7)}");
         }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
     }
 }

@@ -14,9 +14,19 @@ namespace BibliotecaRemake
         [STAThread]
         static void Main()
         {
+            //ID - Funcionario
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            //Criando o login da blibioteca
+            Login entrando = new Login();
+            entrando.saida = false;
+            Application.Run(entrando);
+            if (entrando.saida)
+            {
+                entrando.Dispose();
+                entrando.Close();
+                Application.Run(new Form1());
+            }
         }
     }
 }

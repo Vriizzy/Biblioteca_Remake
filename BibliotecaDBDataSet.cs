@@ -76,9 +76,12 @@ namespace BibliotecaRemake
     }
 }
 
-namespace BibliotecaRemake.BibliotecaDBDataSetTableAdapters {
-    
-    
+namespace BibliotecaRemake.BibliotecaDBDataSetTableAdapters
+{
+    partial class FuncionariosTableAdapter
+    {
+    }
+
     public partial class UsuariosTableAdapter {
     }
 }

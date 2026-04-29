@@ -19,7 +19,7 @@ namespace BibliotecaRemake
         private Funcionarioscs funcionarios;
         private Emprestimos emprestimos;
         private Consulta consulta;
-
+        private Devolver devolver;
 
         public Form1()
         {
@@ -125,6 +125,19 @@ namespace BibliotecaRemake
             consulta = new Consulta();
             tpConsulta.Controls.Add(consulta);
             tcEmprestimo.SelectTab(tpConsulta);
+        }
+
+        private void btnDevolver_Click(object sender, EventArgs e)
+        {
+            if (devolver != null)
+                devolver.Dispose();
+
+            devolver = new Devolver();
+            devolver.Dock = DockStyle.Fill;
+
+            tcEmprestimo.SelectTab(tpDevolver); 
+            tpDevolver.Controls.Clear();        
+            tpDevolver.Controls.Add(devolver);
         }
     }
 }

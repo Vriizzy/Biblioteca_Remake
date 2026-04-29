@@ -456,6 +456,7 @@
             this.btnDevolver.TabIndex = 3;
             this.btnDevolver.Text = "Devolver";
             this.btnDevolver.UseVisualStyleBackColor = true;
+            this.btnDevolver.Click += new System.EventHandler(this.btnDevolver_Click);
             // 
             // btnEmprestar
             // 
