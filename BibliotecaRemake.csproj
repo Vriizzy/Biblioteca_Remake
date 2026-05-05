@@ -55,13 +55,13 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="BibliotecaDBDataSet.cs">
-      <DependentUpon>BibliotecaDBDataSet.xsd</DependentUpon>
+    <Compile Include="BibliotecaDBDataSet1.cs">
+      <DependentUpon>BibliotecaDBDataSet1.xsd</DependentUpon>
     </Compile>
-    <Compile Include="BibliotecaDBDataSet.Designer.cs">
+    <Compile Include="BibliotecaDBDataSet1.Designer.cs">
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
-      <DependentUpon>BibliotecaDBDataSet.xsd</DependentUpon>
+      <DependentUpon>BibliotecaDBDataSet1.xsd</DependentUpon>
     </Compile>
     <Compile Include="Consulta.cs">
       <SubType>UserControl</SubType>
@@ -156,16 +156,16 @@
     <EmbeddedResource Include="Usuario.resx">
       <DependentUpon>Usuario.cs</DependentUpon>
     </EmbeddedResource>
-    <None Include="BibliotecaDBDataSet.xsc">
-      <DependentUpon>BibliotecaDBDataSet.xsd</DependentUpon>
+    <None Include="BibliotecaDBDataSet1.xsc">
+      <DependentUpon>BibliotecaDBDataSet1.xsd</DependentUpon>
     </None>
-    <None Include="BibliotecaDBDataSet.xsd">
+    <None Include="BibliotecaDBDataSet1.xsd">
       <Generator>MSDataSetGenerator</Generator>
-      <LastGenOutput>BibliotecaDBDataSet.Designer.cs</LastGenOutput>
+      <LastGenOutput>BibliotecaDBDataSet1.Designer.cs</LastGenOutput>
       <SubType>Designer</SubType>
     </None>
-    <None Include="BibliotecaDBDataSet.xss">
-      <DependentUpon>BibliotecaDBDataSet.xsd</DependentUpon>
+    <None Include="BibliotecaDBDataSet1.xss">
+      <DependentUpon>BibliotecaDBDataSet1.xsd</DependentUpon>
     </None>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
@@ -186,6 +186,13 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="read_book_study_icon-icons.com_51077.ico" />
+    <None Include="Resources\images__3_-removebg-preview.png" />
+    <None Include="Resources\26434421-fechadas-livro-linha-icone-isolado-em-branco-fundo-educacao-biblioteca-placa-simbolo-vetor-removebg-preview %282%29.png" />
+    <None Include="Resources\images__2_-removebg-preview.png" />
+    <None Include="Resources\26731736-ebook-icone-dentro-linha-estilo-vetor-removebg-preview.png" />
+    <None Include="Resources\images-removebg-preview %281%29.png" />
+    <None Include="Resources\2476763__1_-removebg-preview.png" />
+    <None Include="Resources\2232688-removebg-preview.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

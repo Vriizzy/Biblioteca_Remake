@@ -1,4 +1,4 @@
-﻿using BibliotecaRemake.BibliotecaDBDataSetTableAdapters;
+﻿using BibliotecaRemake.BibliotecaDBDataSet1TableAdapters;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -29,8 +29,8 @@ namespace BibliotecaRemake
 
         private void btnEntrar_Click(object sender, EventArgs e)
         {
-            verificaAcessoTableAdapter consulta = new verificaAcessoTableAdapter();
-            var usuario = (from linha in consulta.GetData(txtUsuario.Text,txtSenha.Text)
+            VerificaAcessoTableAdapter consulta = new VerificaAcessoTableAdapter();
+            var usuario = (from linha in consulta.GetData(txtUsuario.Text, txtSenhaa.Text)
                            select linha).FirstOrDefault();
             if (usuario == null)
             {

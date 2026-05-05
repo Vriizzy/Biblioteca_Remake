@@ -63,6 +63,77 @@ namespace BibliotecaRemake.Properties {
         /// <summary>
         ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _2232688_removebg_preview {
+            get {
+                object obj = ResourceManager.GetObject("2232688-removebg-preview", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _2476763__1__removebg_preview {
+            get {
+                object obj = ResourceManager.GetObject("2476763__1_-removebg-preview", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _26434421_fechadas_livro_linha_icone_isolado_em_branco_fundo_educacao_biblioteca_placa_simbolo_vetor_removebg_preview__2_ {
+            get {
+                object obj = ResourceManager.GetObject("26434421-fechadas-livro-linha-icone-isolado-em-branco-fundo-educacao-biblioteca-p" +
+                        "laca-simbolo-vetor-removebg-preview (2)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _26731736_ebook_icone_dentro_linha_estilo_vetor_removebg_preview {
+            get {
+                object obj = ResourceManager.GetObject("26731736-ebook-icone-dentro-linha-estilo-vetor-removebg-preview", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap images__2__removebg_preview {
+            get {
+                object obj = ResourceManager.GetObject("images__2_-removebg-preview", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap images__3__removebg_preview {
+            get {
+                object obj = ResourceManager.GetObject("images__3_-removebg-preview", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap images_removebg_preview__1_ {
+            get {
+                object obj = ResourceManager.GetObject("images-removebg-preview (1)", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Consulta um recurso localizado do tipo System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap Menu_icon_2_icon_icons_com_71856 {
             get {
                 object obj = ResourceManager.GetObject("Menu_icon_2_icon-icons.com_71856", resourceCulture);

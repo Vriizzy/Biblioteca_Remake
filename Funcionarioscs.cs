@@ -1,4 +1,4 @@
-﻿using BibliotecaRemake.BibliotecaDBDataSetTableAdapters;
+﻿using BibliotecaRemake.BibliotecaDBDataSet1TableAdapters;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static BibliotecaRemake.BibliotecaDBDataSet;
+using static BibliotecaRemake.BibliotecaDBDataSet1;
 
 namespace BibliotecaRemake
 {
@@ -57,15 +57,21 @@ namespace BibliotecaRemake
                 try
                 {
                     FuncionariosTableAdapter funcionarios = new FuncionariosTableAdapter();
-
+                    bool verificacao = bool.Parse(txtAtivo.Text);
+                    if(verificacao == false)
+                    {
+                        MessageBox.Show("Não é possivel registrar um funcionario inativo!");
+                        return;
+                    }
                     funcionarios.Insert(
                         txtNomedeUsuario.Text,
                         txtSenhaHash.Text,
                         txtNomeCompleto.Text,
                         txtCargo.Text,
                         txtEmail.Text,
-                        bool.Parse(txtAtivo.Text)
+                        verificacao
                     );
+                    
 
                     LimparElementos();
                     AtualizarLista();
@@ -142,6 +148,16 @@ namespace BibliotecaRemake
                 btnAcoes.Text = "Atualizar Lista";
                 btnAjustes.Text = "Cadastrar";
             }
+        }
+
+        private void btnTelaPrincipal_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

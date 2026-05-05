@@ -1,4 +1,4 @@
-﻿using BibliotecaRemake.BibliotecaDBDataSetTableAdapters;
+﻿using BibliotecaRemake.BibliotecaDBDataSet1TableAdapters;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static BibliotecaRemake.BibliotecaDBDataSet;
+using static BibliotecaRemake.BibliotecaDBDataSet1;
 
 
 namespace BibliotecaRemake

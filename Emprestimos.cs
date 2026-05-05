@@ -1,4 +1,4 @@
-﻿using BibliotecaRemake.BibliotecaDBDataSetTableAdapters;
+﻿using BibliotecaRemake.BibliotecaDBDataSet1TableAdapters;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -8,7 +8,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static BibliotecaRemake.BibliotecaDBDataSet;
+using static BibliotecaRemake.BibliotecaDBDataSet1;
 
 namespace BibliotecaRemake
 {
@@ -44,7 +44,7 @@ namespace BibliotecaRemake
             else if (livroSelecionado == null) return;
             else if (funcionarioSelecionado == null) return;
             QueriesTableAdapter consulta = new QueriesTableAdapter();
-            consulta.EmprestarLivro(
+            consulta.EmprestarLivros(
                 livroSelecionado.LivroID,
                 funcionarioSelecionado.FuncionarioID,
                 usuarioSelecionado.UsuarioID);
